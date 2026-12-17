@@ -1,0 +1,5 @@
+torch>=2.2
+transformers>=4.45,<5.40
+streamlit>=1.36
+pandas
+plotly

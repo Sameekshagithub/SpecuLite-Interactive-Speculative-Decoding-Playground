@@ -1,0 +1,4 @@
+when,prompt,target,device,k,tokens,normal_s,spec_s,speedup,acceptance
+2026-12-17T16:47:48,The future of artificial intelligence is,gpt2,cpu,4,50,2.803,3.332,0.84,0.583
+2026-12-17T16:50:05,The future of artificial intelligence is,gpt2,cpu,4,50,3.113,3.644,0.85,0.583
+2026-12-17T16:50:50,The future of artificial intelligence is,gpt2,cpu,4,50,4.989,5.909,0.84,0.583
